@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/christmas-banner.gif" alt="Advent of Code 2026 — animated winter banner" width="880">
+  <img src="./christmas-banner.gif" alt="Advent of Code 2026" width="100%">
 
   <br>
 
